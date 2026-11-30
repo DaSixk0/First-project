@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>University – Study in Thailand</title>
+<style>
+:root{--bg:#f6f4ef;--surface:#fff;--text:#1a2238;--muted:#5d6577;--brand:#14305f;--accent:#b8893a;--line:#e2ddd0;--tint:#eef2f9;--hero:#0f2548;--hero2:#1c3f78;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1424;--surface:#151e36;--text:#eef1f8;--muted:#a5afc4;--brand:#9ebbef;--accent:#d9ad5f;--line:#26325a;--tint:#1a2542;--hero:#0a1730;--hero2:#16346a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1424;--surface:#151e36;--text:#eef1f8;--muted:#a5afc4;--brand:#9ebbef;--accent:#d9ad5f;--line:#26325a;--tint:#1a2542;--hero:#0a1730;--hero2:#16346a;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600;line-height:1.2}
+a{color:var(--brand)}
+nav{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:14px 6%;flex-wrap:wrap;gap:8px}
+nav b{font-family:Georgia,serif;font-size:1.05rem;color:var(--brand);letter-spacing:.2px}
+nav div a{margin-left:22px;text-decoration:none;color:var(--text);font-size:.9rem}
+nav div a:hover{color:var(--accent)}
+.hero{background:linear-gradient(135deg,var(--hero),var(--hero2));color:#fff;padding:110px 6% 96px}
+.hero{position:relative;overflow:hidden}
+.hero .in{max-width:1080px;margin:auto;position:relative;z-index:1}
+.hero-img{position:absolute;right:0;bottom:0;width:min(68%,780px);height:100%;opacity:.28;pointer-events:none;-webkit-mask-image:linear-gradient(to right,transparent,#000 45%);mask-image:linear-gradient(to right,transparent,#000 45%)}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;color:#e3c27d;margin-bottom:14px}
+.hero h1{font-size:clamp(2.2rem,5.5vw,3.6rem);margin:0 0 18px;max-width:760px}
+.hero p{max-width:620px;font-size:1.1rem;opacity:.9;margin:0 0 30px}
+.btn{display:inline-block;padding:13px 28px;border-radius:4px;font-weight:600;text-decoration:none;font-size:.95rem;margin-right:10px}
+.b1{background:#d9ad5f;color:#16120a}.b2{border:1px solid rgba(255,255,255,.55);color:#fff}
+section{padding:76px 6%;max-width:1160px;margin:auto}
+.alt{background:var(--tint);max-width:none}.alt>.w{max-width:1080px;margin:auto}
+h2{font-size:2rem;margin:0 0 8px;color:var(--brand)}
+.sub{color:var(--muted);margin:0 0 36px;max-width:640px}
+.bar{width:48px;height:3px;background:var(--accent);margin:0 0 18px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:0;border:1px solid var(--line);background:var(--surface);border-radius:6px;margin-bottom:30px}
+.stats div{padding:24px 12px;text-align:center;border-right:1px solid var(--line)}
+.stats strong{display:block;font-family:Georgia,serif;font-size:2rem;color:var(--brand)}
+.stats span{font-size:.85rem;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:24px;border-top:3px solid var(--accent)}
+.card h3{margin:0 0 8px;font-size:1.12rem}
+.card p,.card li{margin:0;color:var(--muted);font-size:.94rem}
+.card ul{margin:10px 0 0;padding-left:18px}
+.tag{display:inline-block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;background:var(--tint);color:var(--brand);padding:3px 9px;border-radius:99px;margin:12px 6px 0 0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.tabs button{font:inherit;font-size:.92rem;padding:10px 20px;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:99px;cursor:pointer}
+.tabs button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.tabs button.on{color:#0d1424}}
+.panel{display:none}.panel.on{display:block}
+.path{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;counter-reset:s}
+.path div{position:relative;padding:22px 18px 22px 18px;background:var(--surface);border:1px solid var(--line);margin:0 -1px -1px 0}
+.path div:before{counter-increment:s;content:"0" counter(s);font-family:Georgia,serif;color:var(--accent);font-size:1.5rem;display:block}
+.path h3{font-size:1rem;margin:2px 0 4px}.path p{margin:0;font-size:.88rem;color:var(--muted)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;align-items:start}
+.note{font-size:.85rem;color:var(--muted);border-left:3px solid var(--accent);padding-left:12px;margin-top:20px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:15px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{color:var(--muted);margin:10px 0 0}
+footer{background:var(--hero);color:#cfd6e6;padding:44px 6%;font-size:.88rem;text-align:center}
+footer a{color:#e3c27d}
+@media(max-width:560px){nav div a{margin:0 14px 0 0}.stats div{border-right:0;border-bottom:1px solid var(--line)}}
+.ways{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+
+/* animations */
+.hero .eyebrow,.hero h1,.hero p,.hero .btn{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero h1{animation-delay:.12s}.hero p{animation-delay:.24s}.hero .btn{animation-delay:.36s}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.hero-img{animation:drift 9s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translateY(0)}to{transform:translateY(-10px)}}
+html.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+html.js .reveal.in{opacity:1;transform:none}
+.card{transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(15,37,72,.16);border-top-color:var(--brand)}
+.stats div{transition:background .3s ease,transform .3s ease}
+.stats div:hover{background:var(--tint);transform:scale(1.04)}
+.path div{transition:background .3s ease,transform .3s ease}
+.path div:hover{background:var(--tint);transform:translateY(-4px)}
+.btn{transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(0,0,0,.25)}
+.b2:hover{background:rgba(255,255,255,.14)}
+nav div a{position:relative;transition:color .25s ease}
+nav div a:after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--accent);transition:width .3s ease}
+nav div a:hover:after{width:100%}
+.tabs button{transition:transform .2s ease,background .25s ease,color .25s ease}
+.tabs button:hover{transform:translateY(-2px);border-color:var(--brand)}
+.tag{transition:background .25s ease,color .25s ease}.card:hover .tag{background:var(--brand);color:#fff}
+details{transition:box-shadow .25s ease,border-color .25s ease}
+details:hover{box-shadow:0 6px 16px rgba(15,37,72,.12);border-color:var(--accent)}
+details[open] p{animation:rise .4s ease both}
+.panel.on .card{animation:rise .55s cubic-bezier(.2,.7,.2,1) both}
+.panel.on .card:nth-child(2){animation-delay:.07s}.panel.on .card:nth-child(3){animation-delay:.14s}.panel.on .card:nth-child(4){animation-delay:.21s}.panel.on .card:nth-child(5){animation-delay:.28s}.panel.on .card:nth-child(6){animation-delay:.35s}
+.bar{transition:width .8s ease}html.js .reveal .bar,html.js .bar.reveal{width:0}html.js .bar.reveal.in{width:48px}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html.js .reveal{opacity:1!important;transform:none!important}}
+</style>
+</head>
+<body>
+<nav>
+  <b>University</b>
+  <div><a href="#about">About</a><a href="#campuses">Campuses</a><a href="#programs">Programs</a><a href="#journey">Student Journey</a><a href="#faculty">Faculty</a><a href="#faq">FAQ</a></div>
+</nav>
+
+<header class="hero">
+<svg class="hero-img" viewBox="0 0 800 400" preserveAspectRatio="xMaxYMax meet" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<g fill="#fff"><rect x="60" y="250" width="70" height="150"/><rect x="140" y="210" width="60" height="190"/><rect x="620" y="230" width="80" height="170"/><rect x="710" y="180" width="70" height="220"/>
+<rect x="230" y="240" width="380" height="160"/><rect x="290" y="190" width="260" height="50"/><polygon points="265,190 575,190 420,140"/><rect x="396" y="100" width="48" height="40"/><rect x="150" y="320" width="90" height="80"/><rect x="600" y="330" width="100" height="70"/></g>
+<g fill="#0f2548"><rect x="262" y="265" width="26" height="34"/><rect x="310" y="265" width="26" height="34"/><rect x="358" y="265" width="26" height="34"/><rect x="406" y="265" width="26" height="34"/><rect x="454" y="265" width="26" height="34"/><rect x="502" y="265" width="26" height="34"/><rect x="550" y="265" width="26" height="34"/><rect x="330" y="200" width="24" height="24"/><rect x="408" y="200" width="24" height="24"/><rect x="486" y="200" width="24" height="24"/><rect x="396" y="340" width="48" height="60"/></g>
+</svg>
+<div class="in">
+  <div class="eyebrow">Thailand</div>
+  <h1>A global education, with Thailand as your classroom</h1>
+  <p>The University combines internationally oriented curricula, English-language instruction and real industry experience in one of Asia’s most dynamic regions.</p>
+  <a class="btn b1" href="#programs">Explore programs</a><a class="btn b2" href="#journey">See the student journey</a>
+</div></header>
+
+<section id="about">
+  <div class="bar"></div><h2>About the University</h2>
+  <p class="sub">A private university with international roots, serving students from around the world since 1995.</p>
+  <div class="stats">
+    <div><strong>1995</strong><span>Founded</span></div>
+    <div><strong>4,000+</strong><span>Students</span></div>
+    <div><strong>100+</strong><span>Nationalities</span></div>
+    <div><strong>70%+</strong><span>International faculty*</span></div>
+  </div>
+  <p>The university opened its first campus in 1995 and later expanded to meet rising demand for international education in Thailand and across ASEAN. Its programs and degrees are accredited by Thailand’s Ministry of Education, and its business programs have also been recognized by the U.S.-based IACBE.</p>
+  <p class="note">*Figure from the university’s international admissions materials. Please confirm current numbers with the admissions office.</p>
+</section>
+
+<div class="alt"><section id="campuses" class="w" style="padding-left:0;padding-right:0">
+  <div class="bar"></div><h2>Campuses</h2>
+  <p class="sub">Study in a major capital or beside the sea.</p>
+  <div class="grid">
+    <div class="card"><h3>Main Campus</h3><p>The main hub for international programs, with modern classrooms, laboratories and collaborative learning spaces.</p><span class="tag">Business</span><span class="tag">Communication</span><span class="tag">IT</span></div>
+    <div class="card"><h3>City Learning Center</h3><p>Opened in 2015 in the heart of the business district, offering convenient access for working professionals and city-center learning.</p><span class="tag">Downtown</span></div>
+    <div class="card"><h3>Seaside Campus</h3><p>The original campus, close to one of Thailand’s leading resort destinations, with a particular strength in hospitality and tourism.</p><span class="tag">Hospitality</span><span class="tag">Accountancy</span></div>
+  </div>
+</section></div>
+
+<section id="programs">
+  <div class="bar"></div><h2>Programs &amp; Study Paths</h2>
+  <p class="sub">Choose a faculty to see the majors and the career paths they lead to. Availability differs by campus and year.</p>
+  <div class="tabs" id="tabs">
+    <button class="on" data-p="p1">Business &amp; Technology</button>
+    <button data-p="p2">Communication Arts &amp; Design</button>
+    <button data-p="p3">Hospitality</button>
+    <button data-p="p4">Graduate (MBA)</button>
+  </div>
+
+  <div class="panel on" id="p1"><div class="grid">
+    <div class="card"><h3>BBA International Business Management</h3><p>Global trade, cross-cultural management and strategy.</p><ul><li>Paths: import-export, consulting, multinational management</li></ul></div>
+    <div class="card"><h3>BBA Marketing</h3><p>Brand strategy, digital marketing, retail and customer insight.</p><ul><li>Paths: brand management, digital marketing, retail, analytics</li><li>Dual-degree pathway with a U.S. partner has been offered (confirm current status)</li></ul></div>
+    <div class="card"><h3>BBA Entrepreneurship</h3><p>Starting, funding and scaling new ventures.</p><ul><li>Paths: start-ups, family business, innovation roles</li></ul></div>
+    <div class="card"><h3>BBA Airline Business Management</h3><p>Aviation operations, service and commercial management.</p><ul><li>Paths: airlines, airports, travel and logistics</li></ul></div>
+    <div class="card"><h3>BBA Business Administration</h3><p>A broad business degree with concentrations.</p><ul><li>Finance &amp; Banking</li><li>Logistics &amp; Supply Chain</li><li>International Relations</li><li>Event Management</li></ul></div>
+    <div class="card"><h3>Accountancy &amp; IT</h3><p>Bachelor of Accountancy and B.Sc. in Information Technology (English-taught).</p><ul><li>Paths: accounting and audit, software, systems, data roles</li></ul></div>
+  </div></div>
+
+  <div class="panel" id="p2"><div class="grid">
+    <div class="card"><h3>BA Creative Media Design</h3><p>Visual design, digital media production and creative storytelling.</p><ul><li>Paths: design studios, production, content creation</li></ul></div>
+    <div class="card"><h3>Advertising &amp; Digital Marketing Communication</h3><p>Creative communication and digital marketing planning.</p><ul><li>Paths: agencies, brand communication, social media</li></ul></div>
+    <div class="card"><h3>Broadcast &amp; Journalism</h3><p>Reporting, broadcasting and multimedia news production.</p><ul><li>Paths: media, news, presenting, content</li></ul></div>
+    <div class="card"><h3>BA English – Applied Global Communication</h3><p>Advanced English and intercultural communication for international workplaces.</p><ul><li>Paths: international business, services, education, PR</li></ul></div>
+  </div></div>
+
+  <div class="panel" id="p3"><div class="grid">
+    <div class="card"><h3>BBA International Hotel Management</h3><p>Hospitality operations, service management and tourism trends, with practical training in modern facilities.</p><ul><li>Internships at hotels in Thailand and abroad</li><li>Has been offered with dual certification from Blue Mountains International Hotel Management School (confirm current status)</li><li>Paths: hotels and resorts, F&amp;B, front office, revenue, tourism</li></ul></div>
+    <div class="card"><h3>Event Management</h3><p>Planning and running events, meetings and exhibitions.</p><ul><li>Paths: MICE, event agencies, venues, corporate events</li></ul></div>
+  </div></div>
+
+  <div class="panel" id="p4"><div class="grid">
+    <div class="card"><h3>Master of Business Administration</h3><p>Offered in English and Thai tracks, with fast-track options for working professionals.</p><ul><li>Focus areas have included marketing, finance and entrepreneurship</li></ul></div>
+    
+  </div></div>
+  <p class="note">Program lists are compiled from public information and may change. Always confirm majors, campuses and start dates with the university.</p>
+</section>
+
+<div class="alt"><section id="journey" class="w" style="padding-left:0;padding-right:0">
+  <div class="bar"></div><h2>Your Student Journey</h2>
+  <p class="sub">Bachelor’s degrees run on a trimester system and can be completed in about 3.5 years: three years of study plus a three-month internship.</p>
+  <div class="path">
+    <div><h3>English &amp; Foundation</h3><p>English development support for any starting level, alongside core subjects.</p></div>
+    <div><h3>Core Curriculum</h3><p>Business, communication or technology fundamentals with an international perspective.</p></div>
+    <div><h3>Major &amp; Concentration</h3><p>Specialize in your field through projects, case studies and electives.</p></div>
+    <div><h3>Internship</h3><p>About three months of real workplace experience before graduation.</p></div>
+    <div><h3>Career or Further Study</h3><p>Enter industry, start a business or continue to a master’s degree.</p></div>
+  </div>
+</section></div>
+
+<section id="faculty">
+  <div class="bar"></div><h2>Faculty &amp; Teaching</h2>
+  <p class="sub">Learning from instructors with international backgrounds and industry experience.</p>
+  <div class="two">
+    <div>
+      <p>The university describes its teaching staff as an international group, with admissions materials citing more than 70% international faculty. This brings perspectives from many countries into classes that are taught in English.</p>
+      <p>Teaching emphasizes active learning, case studies, group projects and links with industry, supported by internships and guest exposure to working professionals.</p>
+      <p class="note">Individual professor profiles aren’t listed here yet. For names, qualifications and research areas, see the faculty pages on the university’s official website. If you send me the details you want to feature, I can add proper profile cards.</p>
+    </div>
+    <div class="grid" style="grid-template-columns:1fr">
+      <div class="card"><h3>International perspective</h3><p>Instructors from diverse countries, preparing students for global workplaces.</p></div>
+      <div class="card"><h3>Industry connection</h3><p>Curricula built around employability, internships and practical projects.</p></div>
+      <div class="card"><h3>Student support</h3><p>Advising, English development and a multicultural campus community.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="alt"><section id="faq" class="w" style="padding-left:0;padding-right:0">
+  <div class="bar"></div><h2>Frequently Asked Questions</h2><p class="sub">Quick answers for prospective students.</p>
+  <details><summary>Is the University accredited?</summary><p>Yes. It is a private university whose programs are accredited by Thailand’s Ministry of Education.</p></details>
+  <details><summary>Can I study entirely in English?</summary><p>Yes. International programs are taught in English, and Thai-language programs are also available.</p></details>
+  <details><summary>How long is a bachelor’s degree?</summary><p>Typically about 3.5 years on a trimester system, including an internship. Some programs may differ.</p></details>
+  <details><summary>How much is tuition?</summary><p>Fees depend on program, campus and nationality, and change over time. Please request current figures from the university.</p></details>
+  <details><summary>How do I apply?</summary><p>See the requirements and speak with the admissions team through the university’s official website.</p></details>
+</section></div>
+
+<footer>Unofficial information page, compiled from public sources. Details may change; please verify with the university directly.</footer>
+
+<script>
+document.querySelectorAll('#tabs button').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('#tabs button').forEach(function(x){x.classList.remove('on')});
+    document.querySelectorAll('.panel').forEach(function(x){x.classList.remove('on')});
+    b.classList.add('on');document.getElementById(b.dataset.p).classList.add('on');
+  });
+});
+</script>
+
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var sel='section .bar,section h2,section .sub,.stats,section>p,.alt .w>.card,.grid:not(.panel .grid)>.card,.contact .card,.path div,details,.two>div,.ways,.note';
+var els=[].slice.call(document.querySelectorAll(sel)).filter(function(e){return !e.closest('.panel')});
+els.forEach(function(e,i){e.classList.add('reveal');});
+document.querySelectorAll('.grid,.path,.contact,.stats').forEach(function(g){
+  if(g.closest('.panel'))return;
+  [].slice.call(g.children).forEach(function(c,i){c.style.transitionDelay=(i*90)+'ms'});
+});
+function count(el){
+  var t=el.textContent,m=t.match(/[\d,]+/);if(!m)return;
+  var end=parseInt(m[0].replace(/,/g,''),10),pre=t.slice(0,m.index),suf=t.slice(m.index+m[0].length),start=end>1900?end-60:0,dur=1400,t0=null;
+  function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/dur,1),e=1-Math.pow(1-p,3),v=Math.round(start+(end-start)*e);
+    el.textContent=pre+(end>=1000&&end!==1995?v.toLocaleString('en-US'):v)+suf;if(p<1)requestAnimationFrame(step)}
+  requestAnimationFrame(step);
+}
+if(!('IntersectionObserver' in window)||rm){els.forEach(function(e){e.classList.add('in')});return;}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){
+  if(x.isIntersecting){x.target.classList.add('in');
+    if(x.target.classList.contains('stats'))x.target.querySelectorAll('strong').forEach(count);
+    io.unobserve(x.target);}
+})},{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
